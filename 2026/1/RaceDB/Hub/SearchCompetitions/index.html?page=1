@@ -326,7 +326,7 @@ function jump( link ) { window.location = link; }
 
 
 
-<form  action="." class="form-inline search" method="post" > <input type="hidden" name="csrfmiddlewaretoken" value="P8MvUkm5dK4IzKhqeKH1PFYCZFNL8M8GvWaEc63lF7ePm1xQF3Y95fY2AEICfACm"> <div  
+<form  action="." class="form-inline search" method="post" > <input type="hidden" name="csrfmiddlewaretoken" value="23LzYIs8fZLKDj0Cs7YaEUVDeu0Dsa1nNvFBidi06y8ACUVfvQqguceurixTmdYQ"> <div  
     class="row" > <span style="font-size: 180%;">Search Competitions</span>&nbsp;&nbsp;
 
 
